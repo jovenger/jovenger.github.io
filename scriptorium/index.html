@@ -29,8 +29,8 @@ footer{text-align:center;color:var(--doux);padding:24px 16px 40px;font-size:.9re
 [data-langue]{display:none}[data-langue].vue{display:block}
 </style></head>
 <body><header id="haut"><h1>Scriptorium</h1>
-<p data-langue="fr">Le guide complet du camp — version 2.9.0 — un mod de JoVenGer pour Kingdom Come: Deliverance II</p>
-<p data-langue="en">The complete camp guide — version 2.9.0 — a mod by JoVenGer for Kingdom Come: Deliverance II</p>
+<p data-langue="fr">Le guide complet du camp — version 2.9.1 — un mod de JoVenGer pour Kingdom Come: Deliverance II</p>
+<p data-langue="en">The complete camp guide — version 2.9.1 — a mod by JoVenGer for Kingdom Come: Deliverance II</p>
 <div class="langues"><button data-l="fr" onclick="choisir('fr')">Français</button><button data-l="en" onclick="choisir('en')">English</button></div></header>
 <main><div data-langue="fr"><div class="carte vedette">
 <p>Avec Scriptorium, Henry fonde et dirige sa propre compagnie de mercenaires. Il achète une patente, plante son camp où il le veut, engage des soldats et des artisans, puis les fait vivre, s'entraîner et partir en mission. Ce guide explique tout, dans l'ordre, pour bien démarrer, même avec peu d'argent.</p></div><nav class="carte sommaire"><h3>Sommaire</h3><ol><li><a href="#fr-ch1">Bien commencer, avec peu d'argent</a></li><li><a href="#fr-ch2">Le menu U, le programme et le Directeur</a></li><li><a href="#fr-ch3">La construction est libre</a></li><li><a href="#fr-ch4">Les tentes et les lits</a></li><li><a href="#fr-ch5">Les réservations</a></li><li><a href="#fr-ch6">L'entraînement</a></li><li><a href="#fr-ch7">Les soldats</a></li><li><a href="#fr-ch8">Les missions et l'argent</a></li><li><a href="#fr-ch9">Bien monter un artisan</a></li><li><a href="#fr-ch10">Les métiers et leurs chaînes</a></li><li><a href="#fr-ch11">Le dictionnaire du camp</a></li><li><a href="#fr-ch12">Les touches</a></li><li><a href="#fr-ch13">Les pièges à éviter</a></li></ol></nav><div class="carte"><h2 id="fr-ch1">1. Bien commencer, avec peu d'argent</h2>
@@ -198,6 +198,11 @@ footer{text-align:center;color:var(--doux);padding:24px 16px 40px;font-size:.9re
 <li>Un homme dont les jours de poste ne paient rien (sortie de métier, entraînement) ne disparaît plus de la fenêtre de la banque après un chargement.</li>
 <li>Une pièce d'équipement n'est plus perdue quand celle qui doit la remplacer n'arrive pas.</li>
 <li>La liste des ennemis repérés reste maintenant dans sa limite.</li>
+</ul>
+<hr>
+<h3>Correction de la version 2.9.1</h3>
+<ul>
+<li>L'objectif de la semaine « Compter au moins N hommes dans la compagnie » pouvait demander plus d'hommes que le mod n'en admet (82 pour 80). Il ne dépasse plus 80, il n'est plus tiré quand la compagnie est au complet, et une semaine déjà sauvée au-delà est ramenée à 80.</li>
 </ul>
 <hr>
 <h2 id="fr-ch3">3. La construction est libre</h2>
@@ -555,7 +560,7 @@ footer{text-align:center;color:var(--doux);padding:24px 16px 40px;font-size:.9re
 <h2 id="fr-ch9">9. Bien monter un artisan</h2>
 <h3>Les règles communes</h3>
 <ul>
-<li><strong>L'engagement</strong> : 5 000 gros (le palefrenier et l'aide du forgeron, 1 500), payés par le coffre, au menu <strong>U › Embauche</strong>.</li>
+<li><strong>L'engagement</strong> : 5 000 gros (le palefrenier, 1 500), payés par le coffre, au menu <strong>U › Embauche</strong>. L'aide du forgeron ne s'y engage pas : c'est le forgeron qui la prend et la paie, quand la forge a plus de travail qu'elle n'en peut faire et qu'elle en a les moyens.</li>
 <li><strong>Son poste</strong> : chaque artisan travaille à son établi ou à son étal. Posez-le d'abord (voir la liste ci-dessous).</li>
 <li><strong>Sa caisse</strong> : elle se pose seule, gratuite, à côté de son étal. Elle reçoit 200 gros de départ. L'artisan y paie ses matières et ses gens, et y met ses ventes. E sur la caisse pour la voir (avec le programme lancé).</li>
 <li><strong>Son premier stock</strong> est compris dans le prix d'engagement.</li>
@@ -955,6 +960,11 @@ footer{text-align:center;color:var(--doux);padding:24px 16px 40px;font-size:.9re
 <li>The list of spotted enemies now stays within its limit.</li>
 </ul>
 <hr>
+<h3>What is fixed in version 2.9.1</h3>
+<ul>
+<li>The Director's weekly goal on the size of the company could ask for more men than the mod allows (82 for a limit of 80). It never goes above 80 now, it is no longer drawn when the company is full, and a week already saved above the limit is brought back to 80.</li>
+</ul>
+<hr>
 <h2 id="en-ch3">3. Building is free</h2>
 <p><strong>Nothing places itself</strong>: tents, beds, tables, work posts — you place them, wherever you like. Your camp can be a small bivouac or a true town of canvas.</p>
 <h3>Placing an object from the U menu</h3>
@@ -1310,7 +1320,7 @@ footer{text-align:center;color:var(--doux);padding:24px 16px 40px;font-size:.9re
 <h2 id="en-ch9">9. Setting up a craftsman</h2>
 <h3>Common rules</h3>
 <ul>
-<li><strong>Hiring</strong>: 5,000 groschen (the groom and the blacksmith's helper, 1,500), paid by the chest, in the <strong>U menu › Hiring</strong>.</li>
+<li><strong>Hiring</strong>: 5,000 groschen (the groom, 1,500), paid by the chest, in the <strong>U menu › Hiring</strong>. The blacksmith's helper is not hired there: the blacksmith takes one on and pays them when the forge has more work than it can handle and can afford it.</li>
 <li><strong>His post</strong>: each craftsman works at his bench or stall. Place it first (see the list below).</li>
 <li><strong>His till</strong>: it places itself, free, next to his stall. It receives 200 starting groschen. The craftsman pays his materials and his people from it, and puts his sales in it. E on the till to see it (with the program running).</li>
 <li><strong>His first stock</strong> is included in the hiring price.</li>
